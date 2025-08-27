@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+.app { max-width: 900px; margin: 0 auto; padding: 16px; }
+.controls { display: flex; gap: 8px; align-items: center; margin-bottom: 12px; }
+select, button { padding: 8px; }
+
+#progressContainer { width: 100%; height: 6px; background: #1f2937; border-radius: 4px; overflow: hidden; margin: 8px 0 16px; }
+#progressBar { width: 0%; height: 100%; background: #60a5fa; transition: width 0.2s ease; }
+
+.carousel { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.card { position: relative; background: #111827; border: 1px solid #374151; border-radius: 8px; overflow: hidden; }
+.card img { width: 100%; height: 160px; object-fit: cover; display: block; }
+.heart { position: absolute; top: 8px; right: 8px; background: rgba(0,0,0,0.5); color: #fca5a5; border-radius: 50%; width: 32px; height: 32px; display: grid; place-items: center; cursor: pointer; }
+.card .meta { padding: 8px; font-size: 14px; color: #cbd5e1; }
+.info { margin-top: 16px; background: #0b1220; border: 1px solid #334155; border-radius: 8px; padding: 12px; }
+
+.pill { display: inline-block; background: #1f2937; border: 1px solid #334155; border-radius: 999px; padding: 2px 8px; margin: 2px 4px 0 0; font-size: 12px; }
+
+

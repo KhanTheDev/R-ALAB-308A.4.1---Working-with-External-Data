@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Browser</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.7.7/dist/axios.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <h1>The Cat API Browser</h1>
+    <div class="controls">
+      <label for="breedSelect">Choose a breed:</label>
+      <select id="breedSelect"></select>
+      <button id="getFavouritesBtn">Show My Favourites</button>
+    </div>
+
+    <div id="progressContainer">
+      <div id="progressBar"></div>
+    </div>
+
+    <div id="carousel" class="carousel"></div>
+    <div id="infoDump" class="info"></div>
+  </div>
+
+  <script src="Carousel.js"></script>
+  <script src="index.js"></script>
+  <script src="axiosVersion.js"></script>
+</body>
+</html>
+
+
